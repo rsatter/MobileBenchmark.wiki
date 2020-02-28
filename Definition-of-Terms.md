@@ -1,0 +1,4 @@
+Definitions of certain terms to ensure consistent understanding.
+* Distribution Site - a storage site for an app package for distribution for internal usage or testing. Examples include network drive, cloud storage, Appaloosa, AppCenter (HockeyApp), Google Play Developer Comfort, and TestFlight.
+* Framework - framework refers to a toolchain used to build an app. The framework may be cross platform or target only a single platform. Examples include Flutter, Kotlin, React Native, Swift, Uno Platform, Xamarin.Android, Xamarin.Forms, Xamarin.iOS,
+* Platform - an operating system and hardware. Examples include Android, iOS,iOSPad, iOSTV, Linux, OSX, Tizen, Windows.
