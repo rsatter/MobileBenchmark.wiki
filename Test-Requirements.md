@@ -6,13 +6,15 @@ The goal is to benchmark how a mobile app written using a framework performs aga
 ***
 Here is the list of initial tests. 
 
-1. General - Benchmark general performance of
-  * Compile time
-  * Size of app
-  * Load time of the app
-2. JSON Serialization - Test the framework's ability to serialize and deserialize JSON.
+1. General - Benchmark general performance of an app.
+  * Compile time - how long does it take to compile an app.
+  * Packaging time - how long does it take to package an app.
+  * Size of app - the size of the app compiled.
+  * Size of package - the size of the package to be uploaded to test distribution and stores.
+  * Load time of the app - how long does it take to open an app the first time.
+2. JSON Serialization - Test the framework's ability to serialize and deserialize JSON. The file contains the data to load into the database for usage in database testing.
 3. Database - Test the framework's database performance.
-  * Create records
+  * Create records - 
   * Retrieve a record
   * Retrieve multiple records
   * Update a record
