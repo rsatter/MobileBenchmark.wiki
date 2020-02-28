@@ -6,5 +6,18 @@ The goal is to benchmark how a mobile app written using a framework performs aga
 ***
 Here is the list of initial tests. 
 
-1. App load time - Benchmark how fast an app loads on a device built using a framework.
-2. Database Query - Test the 
+1. General - Benchmark general performance of
+  * Compile time
+  * Size of app
+  * Load time of the app
+2. JSON Serialization - Test the framework's ability to serialize and deserialize JSON.
+3. Database - Test the framework's database performance.
+  * Create records
+  * Retrieve a record
+  * Retrieve multiple records
+  * Update a record
+  * Delete records
+4. UI - Test UI
+  * Rendering performance
+  * Responsiveness
+
