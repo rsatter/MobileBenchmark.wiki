@@ -14,21 +14,34 @@ Here is the list of initial tests. The test app is completely self contained. Th
   * Production tests - These tests are measurement for shipping the app to test or app stores.
     * Compile time - measure the length of time to compile and package an app for upload to a distribution site or app store.
     * App size - measure the size of the package that is to be uploaded to a distribution site or app store.
-    * Compile time - how long does it take to compile and package an app.
-    * App size - how big is the package that is to be uploaded to a distrubution site or app store.
-    * App Load - how fast does the app load unto a device or simulator.
-how long does it take to open an app the first time when the app is not running on a device.
+    * App Load - measure the length of time it takes to open an app the first time when the app is not running on a device.
 2. JSON Serialization - Test the framework's ability to serialize and deserialize JSON. The file contains the data to load into the database for usage in database testing.
-  * JSON 
-    * Measure the length of time to read a file and deserialize it into a collection of objects.
-  * M
+  * Measure the length of time to read a file and deserialize it into a collection of objects.
+  * Measure the memory usage.
+  * Measure the CPU usage.
 3. Database - Test the framework's database performance.
-  * Create records - measue long does it take to create records from the objects deserialized from a text file using the frameworks database API.
-  * Retrieve a record - retrieve a record and display.
-    * Static data - measure  loading a screen with data from the database.
-    * Dynamic data - te
- This includes testing objects hydrated data pulled from the database and objects that include dynamic properties.
+  * Create records - test to create records from the objects deserialized from a text file using the frameworks database API.
+    * Measure the length of time to read a file and deserialize it into a collection of objects.
+    * Measure the memory usage.
+    * Measure the CPU usage.
+  * Retrieve a record - tests to retrieve a record and display.
+    * Static data - test to retrieve and display static data.
+      * Measure the length of time to read a record from the database and display the data.
+      * Measure the memory usage.
+      * Measure the CPU usage.
+    * Dynamic data - test to retrieve and display dynamic data. Dynamic data is simple math calculations.
+      * Measure the length of time to read a record from the database, calculate dynamic properties, and display the data.
+      * Measure the memory usage.
+      * Measure the CPU usage.
   * Retrieve multiple records - retrieve a list of records and display them. This measures how quickly the app can retrieve the complete list and display the first set of records.
+    * Static data - test to retrieve and display a list of static data.
+      * Measure the length of time to read data from the database and display the list.
+      * Measure the memory usage.
+      * Measure the CPU usage.
+    * Dynamic data - test to retrieve and display a list of dynamic data. Dynamic data is simple math calculations.
+      * Measure the length of time to read data from the database and display the list.
+      * Measure the memory usage.
+      * Measure the CPU usage.
   * Update a record - update a record. 
   * Delete records
 4. UI - Test UI
