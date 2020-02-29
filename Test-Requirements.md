@@ -4,7 +4,7 @@ The goal is to benchmark how a mobile app written using a framework performs aga
 
 #Tests
 ***
-Here is the list of initial tests. The test app is completely self contained. The app will not test network connectivity since Internet access by devices is completely variable.
+Here is the list of initial tests. The test app is self-contained. The app will not test network connectivity since Internet access by devices is variable.
 
 1. General - Benchmark general performance of an app.
   * Development tests - These tests are measurements that impact developers.
@@ -13,7 +13,7 @@ Here is the list of initial tests. The test app is completely self contained. Th
     * App Load - measures the length of time it takes to load and run the app on a device or simulator.
   * Production tests - These tests are measurement for shipping the app to test or app stores.
     * Compile time - measure the length of time to compile and package an app for upload to a distribution site or app store.
-    * App size - measure the size of the package that is to be uploaded to a distribution site or app store.
+    * App size - measure the size of the package uploaded to a distribution site or app store.
     * App Load - measure the length of time it takes to open an app the first time when the app is not running on a device.
 2. JSON Serialization - Test the framework's ability to serialize and deserialize JSON. The file contains the data to load into the database for usage in database testing.
   * Measure the length of time to read a file and deserialize it into a collection of objects.
@@ -42,9 +42,23 @@ Here is the list of initial tests. The test app is completely self contained. Th
       * Measure the length of time to read data from the database and display the list.
       * Measure the memory usage.
       * Measure the CPU usage.
-  * Update a record - update a record. 
-  * Delete records
-4. UI - Test UI
-  * Rendering performance
-  * Responsiveness
-
+  * Update a record - test updating a record. 
+    * Measure the length of time to update data in the database.
+    * Measure the memory usage.
+    * Measure the CPU usage.
+  * Delete a record - test deleting a record. 
+    * Measure the length of time to delete data in the database.
+    * Measure the memory usage.
+    * Measure the CPU usage.
+4. UI (Optional) - Test UI
+  * Rendering performance - tests of rendering a UI
+    * Simple UI - test rendering a simple UI.
+      * Measure the length of time to render UI.
+      * Measure the memory usage.
+      * Measure the CPU usage.
+    * Complex UI - test rendering a complex UI.
+      * Measure the length of time to render UI.
+      * Measure the memory usage.
+      * Measure the CPU usage.
+  * Responsiveness - test the speed of UI events.
+    * Measure the length of time between touching a button and firing event to handle button click.
