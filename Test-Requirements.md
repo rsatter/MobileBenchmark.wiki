@@ -2,7 +2,7 @@ I invite people to join me in creating a framework for benchmarking mobile app d
 
 The goal is to benchmark how a mobile app written using a framework performs against the native implemented app. 
 
-#Tests
+# Tests
 ***
 Here is the list of initial tests. The test app is self-contained. The app will not test network connectivity since Internet access by devices is variable.
 
