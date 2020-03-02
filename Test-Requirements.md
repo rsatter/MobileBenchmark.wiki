@@ -50,7 +50,7 @@ Here is the list of initial tests. The test app is self-contained. The app will 
     * Measure the length of time to delete data in the database.
     * Measure the memory usage.
     * Measure the CPU usage.
-4. UI (Optional) - Test UI
+4. UI (Optional) - Test UI [Expand this section]
   * Rendering performance - tests of rendering a UI
     * Simple UI - test rendering a simple UI.
       * Measure the length of time to render UI.
