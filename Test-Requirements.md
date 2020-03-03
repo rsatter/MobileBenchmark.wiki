@@ -16,9 +16,14 @@ Here is the list of initial tests. The test app is self-contained. The app will 
     * App size - measure the size of the package uploaded to a distribution site or app store.
     * App Load - measure the length of time it takes to open an app the first time when the app is not running on a device.
 2. JSON Serialization - Test the framework's ability to serialize and deserialize JSON. The file contains the data to load into the database for usage in database testing.
-  * Measure the length of time to read a file and deserialize it into a collection of objects.
-  * Measure the memory usage.
-  * Measure the CPU usage.
+  * Deserialize - deserialize a local file containing JSON objects.
+    * Measure the length of time to read a file and deserialize it into a collection of objects.
+    * Measure the memory usage.
+    * Measure the CPU usage.
+  * Serialize - serialize collection into a local file as JSON.
+    * Measure the length of time to read a file and deserialize it into a collection of objects.
+    * Measure the memory usage.
+    * Measure the CPU usage.
 3. Database - Test the framework's database performance.
   * Create records - test to create records from the objects deserialized from a text file using the frameworks database API.
     * Measure the length of time to read a file and deserialize it into a collection of objects.
